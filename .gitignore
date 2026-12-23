@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dev.log
+preview.log
+.devpid
+.previewpid
+.DS_Store
+*.local
